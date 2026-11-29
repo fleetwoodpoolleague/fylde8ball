@@ -2,8 +2,8 @@
   "completed": false,
   "meta": {
     "name": "Premier Pool Series 2026/27",
-    "venue": "Q's Sports Lounge",
-    "organiser": "Q's Sports Lounge",
+    "venue": "Q\u0027s Sports Lounge",
+    "organiser": "Q\u0027s Sports Lounge",
     "logo": "qs_logo.webp",
     "address": "249-255 Lytham Road, Blackpool, United Kingdom, FY1 6ET",
     "contact": {
@@ -27,7 +27,7 @@
     "rules": "Blackball",
     "type": "Double Elimination",
     "raceToWin": 5,
-    "entryFee": "£25",
+    "entryFee": "\u00A325",
     "handicap": null,
     "maxPlayers": null
   },
@@ -55,7 +55,7 @@
     {
       "name": "Event 5",
       "date": "2026-11-28",
-      "completed": false
+      "completed": true
     },
     {
       "name": "Event 6",

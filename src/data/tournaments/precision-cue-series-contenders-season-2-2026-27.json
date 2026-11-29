@@ -14,7 +14,7 @@
     "urls": {
       "venue": "https://ballersblackpool.co.uk/",
       "organiser": "",
-      "scoreboard": "https://cuescore.com/ranking/Ballers+Precision+Series+Contenders+2+Rankings/85297054"
+      "scoreboard": "https://cuescore.com/ranking/Ballers\u002BPrecision\u002BSeries\u002BContenders\u002B2\u002BRankings/85297054"
     },
     "socials": {
       "facebook": "https://www.facebook.com/profile.php?id=61577596779388",
@@ -27,7 +27,7 @@
     "rules": "Blackball",
     "type": "Round Robin, then Double Elimination",
     "raceToWin": 4,
-    "entryFee": "£25",
+    "entryFee": "\u00A325",
     "handicap": null,
     "maxPlayers": 32
   },
@@ -60,7 +60,7 @@
       "name": "Event 5",
       "date": "2026-11-28",
       "time": "1300",
-      "completed": false
+      "completed": true
     },
     {
       "name": "Grand Final",
